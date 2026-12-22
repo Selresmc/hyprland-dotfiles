@@ -56,9 +56,9 @@ printf "\n  => Choose which settings you want to change\n  -> Need to select usi
 echo
 _hyprland_choice=$(gum choose \
     --header "Select settings:" \
-    --header.foreground "#c5c1c1" \
+    --header.foreground "#c4c1c1" \
     --no-limit \
-    --cursor.foreground "#c5c1c1" \
+    --cursor.foreground "#c4c1c1" \
     "border size" \
     "roundness" \
     "inner gap" \

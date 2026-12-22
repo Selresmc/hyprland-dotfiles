@@ -21,8 +21,8 @@ if grep -q 'mode[[:space:]]*=[[:space:]]*"preferred"' "$config_file" 2>/dev/null
 
     gum spin \
         --spinner minidot \
-        --spinner.foreground "#c5c1c1" \
-        --title.foreground "#c5c1c1" \
+        --spinner.foreground "#c4c1c1" \
+        --title.foreground "#c4c1c1" \
         --title "Setting up for your Monitor" -- \
         sleep 2
 
@@ -38,9 +38,9 @@ if grep -q 'mode[[:space:]]*=[[:space:]]*"preferred"' "$config_file" 2>/dev/null
     display
     refresh_rate=$(gum choose \
                     --header \
-                    --header.foreground "#c5c1c1" \
-                    --selected.foreground "#c5c1c1" \
-                    --cursor.foreground "#c5c1c1" \
+                    --header.foreground "#c4c1c1" \
+                    --selected.foreground "#c4c1c1" \
+                    --cursor.foreground "#c4c1c1" \
                     "60Hz" "75Hz" "120Hz" "144Hz" "165Hz" "180Hz" "200Hz" "240Hz"
                 )
 

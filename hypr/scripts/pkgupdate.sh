@@ -41,10 +41,10 @@ printf "\n"
 
 # Directly check the exit code of gum confirm without capturing output
 if gum confirm "Would you like to," \
-        --prompt.foreground "#c5c1c1" \
+        --prompt.foreground "#c4c1c1" \
         --affirmative "Update now!" \
-        --selected.background "#c5c1c1" \
-        --selected.foreground "#190a0a" \
+        --selected.background "#c4c1c1" \
+        --selected.foreground "#160909" \
         --negative "Skip updating!"; then
     
     # User selected "Update now!" (Exit code 0)
@@ -77,7 +77,7 @@ else
     # User selected "Skip updating!" (Exit code 1) or other error
     gum spin \
         --spinner dot \
-        --spinner.foreground "#c5c1c1" \
+        --spinner.foreground "#c4c1c1" \
         --title "Skipping updating your system..." -- \
         sleep 2
 fi   

@@ -15,11 +15,3 @@
 *.bak-*
 *.orig
 
-# Lokal generierte Dateien (pywal-Farben, Symlinks nach ~/.cache/wal)
-hypr/configs/colors-hyprland.lua
-kitty/colors-kitty.conf
-rofi/themes/rofi-colors.rasi
-swaync/colors.css
-waybar/theme.css
-waybar/style/theme.css
-wlogout/colors.css
